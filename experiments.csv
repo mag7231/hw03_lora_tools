@@ -1,3 +1,4 @@
 name,trainable_params,train_minutes,peak_memory_gb,dev_accuracy
 lora_r8_attn,2457600,25.6,6.42,0.7967
 lora_r8_all,5111808,24.8,6.46,0.8133
+lora_r16_all,10223616,24.6,6.54,0.7733
