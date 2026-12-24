@@ -2,7 +2,7 @@
 
 **ФИО:** `Галайда Матвей Константинович`  
 **Группа:** `М05-601а`  
-**Адаптер:** `<ссылка на Hugging Face Hub или release>`
+**Адаптер:** https://huggingface.co/mag7231/qwen3.5-0.8b-tools-lora
 
 ## Что в репозитории
 
@@ -52,17 +52,17 @@ python predict.py --adapter none \
   --output test_answers_base.jsonl
 
 # итоговый адаптер (локальная папка или id на Hugging Face Hub)
-python predict.py --adapter adapters/adapter_final \
+python predict.py --adapter mag7231/qwen3.5-0.8b-tools-lora \
   --input data/test_inputs.jsonl \
   --output test_answers.jsonl
 ```
 
-Если итоговый адаптер обучен как QLoRA, добавьте `--load-in-4bit`.
+Финальный адаптер — обычная LoRA, поэтому `--load-in-4bit` не нужен.
 
 Проверка на dev:
 
 ```bash
-python predict.py --adapter adapters/adapter_final \
+python predict.py --adapter mag7231/qwen3.5-0.8b-tools-lora \
   --input data/dev.jsonl --output dev_answers.jsonl
 python score.py --pred dev_answers.jsonl --ref data/dev.jsonl --errors errors.jsonl
 ```
