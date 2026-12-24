@@ -57,8 +57,6 @@ python predict.py --adapter CobhamBoss/qwen3.5-0.8b-tools-lora \
   --output test_answers.jsonl
 ```
 
-Финальный адаптер — обычная LoRA, поэтому `--load-in-4bit` не нужен.
-
 Проверка на dev:
 
 ```bash
