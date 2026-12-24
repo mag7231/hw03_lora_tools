@@ -2,7 +2,7 @@
 
 **ФИО:** `Галайда Матвей Константинович`  
 **Группа:** `М05-601а`  
-**Адаптер:** https://huggingface.co/mag7231/qwen3.5-0.8b-tools-lora
+**Адаптер:** https://huggingface.co/CobhamBoss/qwen3.5-0.8b-tools-lora
 
 ## Что в репозитории
 
@@ -52,7 +52,7 @@ python predict.py --adapter none \
   --output test_answers_base.jsonl
 
 # итоговый адаптер (локальная папка или id на Hugging Face Hub)
-python predict.py --adapter mag7231/qwen3.5-0.8b-tools-lora \
+python predict.py --adapter CobhamBoss/qwen3.5-0.8b-tools-lora \
   --input data/test_inputs.jsonl \
   --output test_answers.jsonl
 ```
@@ -62,7 +62,7 @@ python predict.py --adapter mag7231/qwen3.5-0.8b-tools-lora \
 Проверка на dev:
 
 ```bash
-python predict.py --adapter mag7231/qwen3.5-0.8b-tools-lora \
+python predict.py --adapter CobhamBoss/qwen3.5-0.8b-tools-lora \
   --input data/dev.jsonl --output dev_answers.jsonl
 python score.py --pred dev_answers.jsonl --ref data/dev.jsonl --errors errors.jsonl
 ```
